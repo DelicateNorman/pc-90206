@@ -1,0 +1,7 @@
+double integral vs direct powers: orders 0 through 10 matched
+dropping shared-duration binomial rejected at orders [5, 6, 7, 8, 9, 10]
+32 edges; 136 states; tested 16 power comparisons
+full and cut commutator row norms at scales 2 and 128:
+6.4766202 18.1758196
+0.1846006 22.539373
+patterns: 1177 unbuffered high-edge failures: 1176
